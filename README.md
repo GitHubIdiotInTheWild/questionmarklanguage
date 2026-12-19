@@ -12,6 +12,7 @@ no real structure, no promises, nothing here is "finished". use whatever's usefu
 - `lua/` - lua experiments and games
 - `python/` - python scripts and little tkinter tools
 - `misc/` - notes, scratch files, things that don't fit anywhere
+- `sites/` - any random websites i might make
 
 (this list will be out of date within a week, just look at the folders)
 
